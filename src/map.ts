@@ -169,7 +169,7 @@ export function drawMap(canvas: HTMLCanvasElement, trip: Trip, t: number, beside
   if (!g || !shapes || !w) return;
   if (canvas.width !== Math.round(w * dpr) || canvas.height !== Math.round(h * dpr)) { canvas.width = Math.round(w * dpr); canvas.height = Math.round(h * dpr); }
   const css = getComputedStyle(canvas), color = (n: string) => css.getPropertyValue(n).trim();
-  const sea = color('--map-sea'), land = color('--map-land'), focus = color('--map-focus'), shelf = color('--map-shelf'), ink = color('--ink'), sheet = color('--sheet'), hot = color('--glow'), pink = color('--pink');
+  const sea = color('--map-sea'), land = color('--map-land'), focus = color('--map-focus'), shelf = color('--map-shelf'), ink = color('--map-ink'), sheet = color('--sheet'), hot = color('--glow'), pink = color('--map-pin');
   const plan = SCRIPTS[trip], v = viewAt(t, plan.views), gulf = !!plan.gulf;
   // A phone sees a taller strip of land, so it ends closer in.
   if (trip === 'logo' && w < h) v.span *= 1 - 0.55 * smooth((t - 5.4) / 2.4);

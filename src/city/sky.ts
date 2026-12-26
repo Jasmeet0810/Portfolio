@@ -36,5 +36,7 @@ function paint() {
 }
 export function startClock() {
   paint();
+  // Fades start a moment after load, once the first colours are on screen.
+  setTimeout(() => { document.documentElement.dataset.awake = ''; }, 1500);
   setInterval(() => { if (!moved) { paint(); heard.forEach((f) => f()); } }, 20000);
 }

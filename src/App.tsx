@@ -1,4 +1,5 @@
-import { useEffect, useRef } from 'react';
+import { Logo } from './Logo';
+import { useEffect, useRef, useState } from 'react';
 import { Analytics } from '@vercel/analytics/react';
 import { BrowserRouter, Link, Navigate, NavLink, Route, Routes, useLocation } from 'react-router-dom';
 import { CityCanvas } from './city/City';
@@ -21,6 +22,14 @@ function Shell() {
   const { pathname, hash } = useLocation();
   const main = useRef<HTMLElement>(null);
   const first = useRef(true);
+  // Once the page moves, the logo gets a plain backing so it never sits on top of text or a photo.
+  const [scrolled, setScrolled] = useState(false);
+  useEffect(() => {
+    const read = () => setScrolled(scrollY > 24);
+    read();
+    addEventListener('scroll', read, { passive: true });
+    return () => removeEventListener('scroll', read);
+  }, []);
   useEffect(() => {
     if (!hash) window.scrollTo(0, 0);
     if (first.current) first.current = false;
@@ -30,8 +39,8 @@ function Shell() {
     <>
       <a className="skip" href="#main">Skip to content</a>
       <CityCanvas />
-      <header className="top">
-        <Link className="brand" to="/" state="journey" onClick={() => window.scrollTo(0, 0)} aria-label="JK, Jasmeet Kaur: home, with the flight from India to Dubai">JK</Link>
+      <header className="top" data-scrolled={scrolled || undefined}>
+        <Link className="brand" to="/" state="journey" onClick={() => window.scrollTo(0, 0)} aria-label="Jasmeet Kaur: home, with the flight from India to Dubai"><Logo /></Link>
         <nav aria-label="Main">{NAV.map(([to, label, short]) => <NavLink key={to} to={to}>{short ? <><span className="long">{label}</span><span className="short">{short}</span></> : label}</NavLink>)}</nav>
       </header>
       <main id="main" ref={main} tabIndex={-1} key={pathname}>

@@ -93,7 +93,7 @@ export default function Home() {
           <span aria-hidden="true" onPointerLeave={() => pick(null)}>
             {WORDS.map((w, i) => {
               const quiet = QUIET.has(w), k = kin?.[i] ?? 0;
-              return <span key={i}><span id={word === i ? 'thread-from' : undefined} className={`${quiet ? '' : 'live'} ${word === i ? 'now' : ''}`} style={k > 0.12 ? { backgroundColor: `rgb(255 122 56 / ${Math.min(0.55, k * 0.8)})`, color: 'var(--ink)' } : undefined}
+              return <span key={i}><span id={word === i ? 'thread-from' : undefined} className={`${quiet ? '' : 'live'} ${word === i ? 'now' : ''}`} style={k > 0.12 ? { backgroundColor: `rgb(var(--mark) / ${Math.min(0.55, k * 0.8)})`, color: 'var(--ink)' } : undefined}
                 onPointerEnter={() => !quiet && pick(i)} onClick={() => !quiet && pick(i)}>{w}</span> </span>;
             })}
           </span>
