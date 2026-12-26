@@ -4,6 +4,7 @@ import { BrowserRouter, Link, Navigate, NavLink, Route, Routes, useLocation } fr
 import { CityCanvas } from './city/City';
 import { LINKS } from './data';
 import Contact from './pages/Contact';
+import Match from './pages/Match';
 import Effects from './pages/Effects';
 import Experience from './pages/Experience';
 import Film from './pages/Film';
@@ -46,6 +47,7 @@ function Shell() {
           <Route path="/experience" element={<Experience />} />
           <Route path="/effects" element={<Effects />} />
           <Route path="/contact" element={<Contact />} />
+          <Route path="/match" element={<Match />} />
           <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>
       </main>

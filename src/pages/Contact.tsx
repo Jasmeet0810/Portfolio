@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom';
 import { Stage } from '../city/City';
 import { avenue } from '../city/formations';
 import { JOBS, LINKS } from '../data';
@@ -17,6 +18,7 @@ export default function Contact() {
         <p className="lead">Messy data, slow manual work, an AI idea nobody has pinned down yet. That’s my kind of brief.</p>
         <a className="mail" href={`mailto:${LINKS.email}`}>{LINKS.email}</a>
         <p className="links"><CopyEmail /><Go label="LinkedIn" href={LINKS.linkedin} /><Go label="GitHub" href={LINKS.github} /><a href={LINKS.resume} download>Download resume (PDF)</a></p>
+        <p className="act"><Link className="btn solid" to="/match">Check my work against your job</Link></p>
       </div>
       <Stage id="contact" build={CITY} hot={LIT}><Effects /></Stage>
     </section>

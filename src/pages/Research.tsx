@@ -2,6 +2,9 @@ import { useState } from 'react';
 import { models } from '../city/formations';
 import { Stage } from '../city/City';
 import { Effects } from '../Effect';
+import { Race } from '../Race';
+import { Signal } from '../Signal';
+import { Topple } from '../Topple';
 import { Go, usePage } from '../ui';
 
 const MODELS = [{ name: 'LSTM', clean: 98.6, noisy: 98.6 }, { name: 'Transformer', clean: 98.6, noisy: 96.2 }, { name: 'CNN-LSTM', clean: 89.7, noisy: 85.3 }];
@@ -28,6 +31,9 @@ export default function Research() {
         </Stage>
       </section>
       <div className="sheet">
+        <Signal />
+        <Topple />
+        <Race />
         <section className="wrap brief">
           <div><h2>The paper</h2><p>“Impact of Feature Variability and Perturbation on Time Series Models for EEG-based Depression Classification”. Accepted at IEEE ICCCNT 2025.</p><p className="links"><Go label="Code on GitHub" href="https://github.com/Jasmeet0810/Depression-Detection-Using-Time-Series-Model" /><Go label="How the study works" href="/work/eeg" /></p></div>
           <div><h2>Why it matters</h2><p>Anyone can score well on clean data. Noise shows you which model is ready to leave the lab.</p></div>
