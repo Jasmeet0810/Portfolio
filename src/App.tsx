@@ -1,4 +1,5 @@
 import { useEffect, useRef } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 import { BrowserRouter, Link, Navigate, NavLink, Route, Routes, useLocation } from 'react-router-dom';
 import { CityCanvas } from './city/City';
 import { LINKS } from './data';
@@ -35,6 +36,8 @@ function Shell() {
       <main id="main" ref={main} tabIndex={-1} key={pathname}>
         <Routes>
           <Route path="/" element={<Home />} />
+          {/* The same home page under a link made for one person or company, so its visits are counted on their own. */}
+          <Route path="/hi/:who" element={<Home />} />
           <Route path="/film" element={<Film />} />
           <Route path="/work" element={<Work />} />
           <Route path="/work/:id" element={<Project />} />
@@ -53,5 +56,5 @@ function Shell() {
   );
 }
 export default function App() {
-  return <BrowserRouter><Shell /></BrowserRouter>;
+  return <BrowserRouter><Shell />{import.meta.env.PROD && <Analytics />}</BrowserRouter>;
 }
