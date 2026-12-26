@@ -67,7 +67,7 @@ export const WORK: Work[] = [
     links: [{ label: 'Code on GitHub', href: gh + 'Price_Estimation_EGS' }],
   },
   {
-    id: 'eeg', name: 'EEG depression study', where: 'Published at ICCCNT 2025',
+    id: 'eeg', name: 'EEG depression study', where: 'Accepted at IEEE ICCCNT 2025',
     line: 'Three models, one noisy brain signal. Which one holds up?',
     problem: 'EEG models can look brilliant on clean recordings. Real ones are noisy, so I tested three architectures on both.',
     steps: [

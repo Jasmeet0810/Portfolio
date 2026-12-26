@@ -10,7 +10,7 @@ export const SCENES: Scene[] = [
   { at: 3, year: '2020', title: 'College, from home', text: 'BSc IT at Amity University. Covid turned my first semester into a laptop screen.', node: 0, tag: 'Home' },
   { at: 6.4, year: '2021', title: 'Then I moved to Noida', text: 'New campus, new pace. Home became a once or twice a year thing.' },
   { at: 9.4, year: '2023', title: 'BSc in IT, done', text: 'Plus a summer at Prodigy InfoTech, turning raw data into dashboards.', node: 0, tag: 'Amity University, Noida' },
-  { at: 13.4, year: '2023', title: 'Then a master’s in AI', text: 'Same campus, harder questions. My research on noisy brain signals was published at ICCCNT 2025.', node: 0, tag: 'Amity University, Noida', steps: ['64-channel EEG', 'LSTM', 'CNN-LSTM', 'Transformer'] },
+  { at: 13.4, year: '2023', title: 'Then a master’s in AI', text: 'Same campus, harder questions. My research on noisy brain signals was accepted at IEEE ICCCNT 2025.', node: 0, tag: 'Amity University, Noida', steps: ['64-channel EEG', 'LSTM', 'CNN-LSTM', 'Transformer'] },
   { at: 17.4, year: '2024', title: 'First AI job', text: 'Globe Capital Market, Connaught Place. Engineer by day, master’s student after hours.', node: 0, tag: 'Globe Capital, Ansal Bhawan', steps: ['Financial reports', 'AI summaries'] },
   { at: 23.4, year: '2025', title: 'July 2025: Dubai', text: 'Master’s done. One flight, a whole new skyline.' },
   { at: 32, year: '2025', title: 'Lazulite, Production City', text: 'My first job in Dubai, and people were copying proposals into slides by hand.', node: 0, tag: 'Lazulite, Makateb 4' },

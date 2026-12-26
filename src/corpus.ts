@@ -12,7 +12,7 @@ export const CORPUS: Chunk[] = [
   { title: 'Pricing estimator', to: '/work/pricing', text: 'I built an API that reads quotations from PDFs, spreadsheets and photos with OCR, then estimates the cost and selling price.' },
   { title: 'Campaign dashboard', to: '/work/campaign', text: 'I made a marketing analytics dashboard in Streamlit that compares ad campaigns across Instagram, Facebook, YouTube and Google.' },
   { title: 'Digit recogniser', to: '/lab', text: 'I trained a neural network that recognises handwritten digits. It runs in your browser, and you can draw for it in the Lab.' },
-  { title: 'EEG research', to: '/research', text: 'I published a research paper at ICCCNT 2025 on detecting depression from EEG brain signals with deep learning.' },
+  { title: 'EEG research', to: '/research', text: 'My research paper was accepted at IEEE ICCCNT 2025. It is about detecting depression from EEG brain signals with deep learning.' },
   { title: 'Model robustness', to: '/research', text: 'I tested how LSTM, CNN-LSTM and Transformer models hold up when noise is added to the signal. The LSTM stayed at 98.6% accuracy.' },
   { title: 'LLMs', to: '/work', text: 'I work with large language models: Claude, OpenAI GPT and Gemini, plus Llama running locally with Ollama.' },
   { title: 'LangChain and LangGraph', to: '/work', text: 'I use LangChain and LangGraph for LLM workflows, prompt engineering, chatbots and agents with memory.' },

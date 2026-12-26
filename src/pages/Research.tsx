@@ -29,7 +29,7 @@ export default function Research() {
       </section>
       <div className="sheet">
         <section className="wrap brief">
-          <div><h2>The paper</h2><p>“Impact of Feature Variability and Perturbation on Time Series Models for EEG-based Depression Classification”, ICCCNT 2025.</p><p className="links"><Go label="Code on GitHub" href="https://github.com/Jasmeet0810/Depression-Detection-Using-Time-Series-Model" /><Go label="How the study works" href="/work/eeg" /></p></div>
+          <div><h2>The paper</h2><p>“Impact of Feature Variability and Perturbation on Time Series Models for EEG-based Depression Classification”. Accepted at IEEE ICCCNT 2025.</p><p className="links"><Go label="Code on GitHub" href="https://github.com/Jasmeet0810/Depression-Detection-Using-Time-Series-Model" /><Go label="How the study works" href="/work/eeg" /></p></div>
           <div><h2>Why it matters</h2><p>Anyone can score well on clean data. Noise shows you which model is ready to leave the lab.</p></div>
           <div><h2>Speaking</h2><p>I took the mic at Amity University for IEEE ICRITO 2024, with a workshop on where AI is heading next.</p></div>
         </section>
