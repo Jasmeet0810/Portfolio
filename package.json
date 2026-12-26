@@ -1,13 +1,13 @@
 {
-  "name": "jasmee-kaur-portfolio",
+  "name": "jasmeet-kaur-portfolio",
   "private": true,
   "version": "1.0.0",
+  "author": "Jasmeet Kaur",
   "type": "module",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
     "lint": "eslint .",
-    "author": "mistershashanksingh",
     "preview": "vite preview"
   },
   "dependencies": {
