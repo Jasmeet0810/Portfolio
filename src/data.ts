@@ -8,6 +8,21 @@ const gh = 'https://github.com/Jasmeet0810/';
 
 export const WORK: Work[] = [
   {
+    id: 'tenancy', name: 'Tenancy Checker', where: 'Open source, for Dubai renters',
+    line: 'Reads your rent contract before you sign it.',
+    problem: 'Most people sign a Dubai rent contract without knowing which clauses the law doesn’t allow. This reads it first, flags the risky lines and works out the dates to remember.',
+    steps: [
+      { name: 'Hide', does: 'Emirates IDs, phone numbers, emails and IBANs are masked before anything reads the text.' },
+      { name: 'Read', does: 'An AI model, or a free pattern reader, pulls out the facts with a quote for each one.' },
+      { name: 'Prove', does: 'Every quote is looked up in the contract. No match, no fact.' },
+      { name: 'Judge', does: 'Plain code compares each clause with Dubai rental law and names the article.' },
+      { name: 'Report', does: 'Risky lines are marked in the contract, next to the reason and the last day to act.' },
+    ],
+    decisions: ['The AI never gives the legal verdict. Code does, so the same facts always get the same answer.', 'Text hidden in a contract can’t change the rules.'],
+    tools: ['Python', 'FastAPI', 'Pydantic', 'LLM structured outputs', 'pytest'],
+    links: [{ label: 'Code on GitHub', href: gh + 'tenancy-checker' }],
+  },
+  {
     id: 'property', name: 'Property intelligence', where: 'Unique Asset Experts',
     line: 'Ask your property records anything. Get a straight answer.',
     problem: 'Property, owner and tenant details were buried in records that people searched by hand. I built a retrieval system, so now they just ask.',
@@ -62,7 +77,7 @@ export const WORK: Work[] = [
       { name: 'Estimate', does: 'Costs come from an editable cost table. The reply has an estimated cost, a suggested price and a confidence range.' },
     ],
     decisions: ['The model runs locally, so quotations stay on the machine.', 'Results export to CSV and Excel.'],
-    tools: ['FastAPI', 'Tesseract OCR', 'spaCy', 'Llama 3', 'Ollama'],
+    tools: ['FastAPI', 'Tesseract OCR', 'Llama 3', 'Ollama'],
   },
   {
     id: 'eeg', name: 'EEG depression study', where: 'Accepted at IEEE ICCCNT 2025',
@@ -115,7 +130,7 @@ export const WORK: Work[] = [
       { name: 'Data', does: 'Sample campaign data from Instagram, Facebook, YouTube and Google.' },
       { name: 'Metrics', does: 'Pandas works out click-through rate, cost per click and conversion rate.' },
       { name: 'Charts', does: 'Altair charts show impressions and clicks over time.' },
-      { name: 'Assistant', does: 'A simulated assistant shows how questions about the data would work.' },
+      { name: 'Assistant', does: 'Type a question in plain English. The answer is worked out from the data.' },
     ],
     decisions: ['Raw data stays one click away, so any number can be checked.'],
     tools: ['Streamlit', 'Pandas', 'Altair'],
@@ -133,6 +148,14 @@ export const JOBS = [
   { role: 'Data Analytics Intern', org: 'Prodigy InfoTech', short: 'Prodigy', place: 'Delhi', when: 'May 2023 to Jul 2023', did: 'Where it started: customer analytics in Python and SQL, dashboards in Power BI and Tableau.' },
 ];
 
+/** Google skill badges. Add a link to one and its name becomes a link to the credential. */
+export const CERTS: { name: string; learned: string; href?: string }[] = [
+  { name: 'Multimodal RAG with Gemini', learned: 'Search across text, tables and images' },
+  { name: 'Vertex AI Gemini API', learned: 'Gemini inside a real application' },
+  { name: 'GenAI apps with Streamlit', learned: 'From prompt to a working web app' },
+  { name: 'Gemini and Imagen', learned: 'Apps that read and create images' },
+  { name: 'Prompt design in Vertex AI', learned: 'Prompts that behave the same way twice' },
+];
 export const LINKS = {
   email: 'jasmeet08virdi@gmail.com',
   linkedin: 'https://www.linkedin.com/in/jasmeet-kaur-virdi',

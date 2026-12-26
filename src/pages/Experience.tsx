@@ -1,6 +1,6 @@
 import { useMemo, useState } from 'react';
 import photo from '../assets/mypic.jpeg';
-import { JOBS, LINKS } from '../data';
+import { CERTS, JOBS, LINKS } from '../data';
 import { avenue } from '../city/formations';
 import { Stage } from '../city/City';
 import { Effects } from '../Effect';
@@ -38,9 +38,13 @@ export default function Experience() {
             <h2>About me</h2>
             <p className="bio">I’m a full-picture engineer. I care about the model, the service behind it and the screen someone actually taps. I test what I ship, and when a decision matters, a human makes it.</p>
             <h3>Education</h3><p>MSc Artificial Intelligence and Data Analytics, 2025. BSc Information Technology, 2023. Both from Amity University, Noida.</p>
-            <h3>Google certificates, 2025</h3><p>Vertex AI Gemini API, multimodal RAG, GenAI apps with Streamlit, Gemini and Imagen, prompt design.</p>
             <a className="btn" href={LINKS.resume} download>Download resume (PDF)</a>
           </div>
+        </section>
+        <section className="wrap certs">
+          <h2>Five Google AI badges</h2>
+          <p className="sub">All earned in 2025, all on building with Gemini and Vertex AI.</p>
+          <ul>{CERTS.map((c) => <li key={c.name}><b>{c.href ? <a href={c.href} target="_blank" rel="noreferrer">{c.name}</a> : c.name}</b><p>{c.learned}</p></li>)}</ul>
         </section>
       </div>
     </>

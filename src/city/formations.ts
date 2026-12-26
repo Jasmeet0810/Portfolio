@@ -119,7 +119,7 @@ export const skyline = (points: Vec3[], tall: number[]): Build => (count) => {
 export const landmarks = (n: number): Build => (count) => {
   const r = rng(5), used = new Set<string>(), boxes: Box[] = [], nodes: Vec3[] = [];
   for (let i = 0; i < n; i++) {
-    const back = i > 3, x = (i % 4) * 2 - 3, z = back ? 1 : -2, h = (back ? 2.7 : 4.8) + r() * 1.6;
+    const back = i > 3, x = back ? (i - 4) * 2 - (n - 5) : i * 2 - 3, z = back ? 1 : -2, h = (back ? 2.7 : 4.8) + r() * 1.6;
     used.add(`${x},${z}`);
     boxes.push(...landmark(i, x * LOT, z * LOT, h, 1.2, i, r));
     nodes.push([x * LOT, h, z * LOT]);

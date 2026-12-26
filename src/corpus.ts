@@ -4,6 +4,7 @@ export type Chunk = { title: string; text: string; to: string };
 export const CORPUS: Chunk[] = [
   { title: 'Current role', to: '/experience', text: 'I currently work as an AI Engineer at Future Legacy Real Estate in Dubai. That is my job now, since July 2026.' },
   { title: 'Brokerage CRM', to: '/work/crm', text: 'I build the web app for a Dubai brokerage’s own CRM: leads, clients, three sales pipelines and screens for nine user roles.' },
+  { title: 'Tenancy Checker', to: '/work/tenancy', text: 'I built an open-source tool that reads a Dubai rent contract, finds risky clauses and key dates, and quotes the line behind each one.' },
   { title: 'Property intelligence', to: '/work/property', text: 'I built a RAG system that answers questions about property, owner and tenant records in plain English, with Gemini, LangChain and vector search.' },
   { title: 'Document intelligence', to: '/work/property', text: 'I build document pipelines that read contracts, agreements and property documents, extract the details and summarise them.' },
   { title: 'Lead scoring', to: '/work/scoring', text: 'I built lead scoring services that rank CRM customers so a sales team knows who to call first, using FastAPI and PostgreSQL.' },

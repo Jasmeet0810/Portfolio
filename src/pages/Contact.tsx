@@ -2,6 +2,7 @@ import { Stage } from '../city/City';
 import { avenue } from '../city/formations';
 import { JOBS, LINKS } from '../data';
 import { Effects } from '../Effect';
+import { Hire } from '../Hire';
 import { CopyEmail, Go, usePage } from '../ui';
 
 const CITY = avenue(JOBS.length, 'back');
@@ -9,6 +10,7 @@ const LIT = JOBS.map((_, i) => (i === JOBS.length - 1 ? 1 : 0));
 export default function Contact() {
   usePage('Contact, Jasmeet Kaur');
   return (
+    <>
     <section className="wrap split research">
       <div>
         <h1>Bring me the hard problem.</h1>
@@ -18,5 +20,7 @@ export default function Contact() {
       </div>
       <Stage id="contact" build={CITY} hot={LIT}><Effects /></Stage>
     </section>
+    <div className="sheet"><Hire /></div>
+    </>
   );
 }

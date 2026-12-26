@@ -5,6 +5,7 @@ import { skyline, type Vec3 } from '../city/formations';
 import { CORPUS, TEXTS } from '../corpus';
 import { cosine, embed, loadEmbedder, project3, search, tokenize, type Embedder, type Hit } from '../embed';
 import { Journey } from '../Journey';
+import { Bluff } from '../Bluff';
 import { Commits } from '../Commits';
 import { Debugger } from '../Debugger';
 import { Verbs } from '../Verbs';
@@ -137,6 +138,7 @@ export default function Home() {
 
       <div className="sheet">
         <Verbs />
+        <Bluff />
         <Commits />
         {index && <Debugger e={index.e} vecs={index.vecs} />}
       </div>
