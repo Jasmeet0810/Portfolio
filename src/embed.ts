@@ -6,7 +6,7 @@ const DIM = 64;
 export type Embedder = { vocab: Map<string, number>; m: Int8Array };
 
 export const makeEmbedder = (vocab: string, weights: ArrayBuffer): Embedder => ({
-  vocab: new Map(vocab.split('\n').map((t, i) => [t, i])),
+  vocab: new Map(vocab.split(/\r?\n/).map((t, i) => [t, i])),
   m: new Int8Array(weights),
 });
 

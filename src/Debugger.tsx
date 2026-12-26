@@ -17,7 +17,7 @@ const CODE = [
   <>{'  '}<K>return</K> best.text</>,
   <>{'}'}</>,
 ];
-const TRIES = ['can you search long contracts', 'a chatbot that remembers me', 'chicken biryani recipe'];
+const TRIES = ['can you search long contracts', 'a chatbot that remembers me', 'paneer tikka recipe'];
 
 /** The search behind this site, one line at a time. Every value shown is computed here, not written in. */
 export function Debugger({ e, vecs }: { e: Embedder; vecs: Float32Array[] }) {
