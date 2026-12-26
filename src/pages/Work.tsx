@@ -17,7 +17,7 @@ export default function Work() {
     <section className="split wrap index">
       <div>
         <h1>Work</h1>
-        <p className="lead">Nine builds, nine towers. Pick one, walk in and see what’s under the hood.</p>
+        <p className="lead">Ten builds, ten towers. Pick one, walk in and see what’s under the hood.</p>
         <ul className="list" onMouseLeave={() => setOn(null)}>
           {WORK.map((x, i) => (
             <li key={x.id} className={on === i ? 'on' : ''}>

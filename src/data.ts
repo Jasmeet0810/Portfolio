@@ -52,6 +52,20 @@ export const WORK: Work[] = [
     tools: ['React', 'TypeScript', 'TanStack Query', 'zod', 'Playwright'],
   },
   {
+    id: 'invoice', name: 'Invoice checker', where: 'Freelance client',
+    line: 'Reads an invoice, then redoes the maths.',
+    problem: 'AI can misread a number, and a misread invoice means a wrong payment. This reads Indian GST invoices, works out every sum again and approves only what adds up.',
+    steps: [
+      { name: 'Sort', does: 'Blank and broken files are turned away. A file with several invoices is split into one each.' },
+      { name: 'Read', does: 'Known layouts are read by plain code. Scans go through OCR, and other layouts go to a vision model.' },
+      { name: 'Recheck', does: 'Every line, tax row and total is worked out again, separately from the AI.' },
+      { name: 'Decide', does: 'If the maths, the cross-check and the currency agree, it’s approved. If not, it waits for a person, with the reason.' },
+      { name: 'Correct', does: 'A reviewer fixes a value and the whole check runs again. Every change is recorded.' },
+    ],
+    decisions: ['The AI reads, but it never approves. Plain arithmetic does.', 'Even a person can’t approve an invoice that doesn’t add up.'],
+    tools: ['Python', 'FastAPI', 'Qwen-VL', 'Mistral OCR', 'PostgreSQL', 'Pydantic', 'pytest'],
+  },
+  {
     id: 'proposal', name: 'Proposal generator', where: 'Lazulite',
     line: 'Product page in, branded slides out, human in charge.',
     problem: 'Every proposal started with copy and paste. Now the AI does the drafting, and a person approves every word before the file is made.',
@@ -141,7 +155,7 @@ export const WORK: Work[] = [
 /** Newest first. */
 export const JOBS = [
   { role: 'AI Engineer', org: 'Future Legacy Real Estate', short: 'Future Legacy', place: 'Dubai', when: 'Jul 2026 to now', did: 'Building the brokerage its own CRM: leads, three pipelines and a tailored view for each of nine roles.' },
-  { role: 'Freelance AI Engineer', org: 'Self-employed', short: 'Freelance', place: 'Dubai', when: 'Dec 2025 to now', did: 'Chatbots that remember, documents that answer back, and busywork handed to software.' },
+  { role: 'Freelance AI Engineer', org: 'Self-employed', short: 'Freelance', place: 'Dubai', when: 'Dec 2025 to now', did: 'Chatbots that remember, invoices that get their maths checked, and busywork handed to software.' },
   { role: 'AI Developer', org: 'Unique Asset Experts Real Estate', short: 'Unique Asset', place: 'Dubai', when: 'Dec 2025 to Jul 2026', did: 'Taught the CRM to rank leads, property records to answer questions, and contracts to summarise themselves.' },
   { role: 'AI Developer', org: 'Lazulite Technology Services', short: 'Lazulite', place: 'Dubai', when: 'Jul 2025 to Dec 2025', did: 'Built the platform that turns product pages into branded proposals, on the Claude API.' },
   { role: 'AI Engineer', org: 'Globe Capital Market', short: 'Globe Capital', place: 'Delhi', when: 'Mar 2024 to Jul 2025', did: 'Automated financial reports and added AI summaries, while finishing my master’s.' },

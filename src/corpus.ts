@@ -8,6 +8,7 @@ export const CORPUS: Chunk[] = [
   { title: 'Property intelligence', to: '/work/property', text: 'I built a RAG system that answers questions about property, owner and tenant records in plain English, with Gemini, LangChain and vector search.' },
   { title: 'Document intelligence', to: '/work/property', text: 'I build document pipelines that read contracts, agreements and property documents, extract the details and summarise them.' },
   { title: 'Lead scoring', to: '/work/scoring', text: 'I built lead scoring services that rank CRM customers so a sales team knows who to call first, using FastAPI and PostgreSQL.' },
+  { title: 'Invoice checker', to: '/work/invoice', text: 'I built an invoice processing system for a freelance client. It reads GST invoices, recalculates every total and tax, and holds wrong ones for a person to review.' },
   { title: 'Proposal generator', to: '/work/proposal', text: 'I built a generative AI platform that writes PowerPoint presentations and proposals with the Claude API. A person approves the content first.' },
   { title: 'Human approval', to: '/work/proposal', text: 'I keep a human in the loop. People review and edit what the AI wrote before it becomes a final document.' },
   { title: 'Pricing estimator', to: '/work/pricing', text: 'I built an API that reads quotations from PDFs, spreadsheets and photos with OCR, then estimates the cost and selling price.' },
