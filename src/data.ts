@@ -49,7 +49,6 @@ export const WORK: Work[] = [
     ],
     decisions: ['A fixed output shape makes every deck consistent.', 'Approval comes before generation, so mistakes are cheap to fix.'],
     tools: ['Claude API', 'Flask', 'React', 'LangChain', 'PostgreSQL', 'Redis'],
-    links: [{ label: 'Code on GitHub', href: gh + 'AI_Chatbot' }],
   },
   {
     id: 'pricing', name: 'Pricing estimator', where: 'Personal project',
@@ -64,7 +63,6 @@ export const WORK: Work[] = [
     ],
     decisions: ['The model runs locally, so quotations stay on the machine.', 'Results export to CSV and Excel.'],
     tools: ['FastAPI', 'Tesseract OCR', 'spaCy', 'Llama 3', 'Ollama'],
-    links: [{ label: 'Code on GitHub', href: gh + 'Price_Estimation_EGS' }],
   },
   {
     id: 'eeg', name: 'EEG depression study', where: 'Accepted at IEEE ICCCNT 2025',
