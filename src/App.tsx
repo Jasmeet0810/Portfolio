@@ -1,24 +1,57 @@
-import React from 'react';
-import Navigation from './components/Navigation';
-import Hero from './components/Hero';
-import About from './components/About';
-import Skills from './components/Skills';
-import Education from './components/Education';
-import Projects from './components/Projects';
-import Contact from './components/Contact';
+import { useEffect, useRef } from 'react';
+import { BrowserRouter, Link, Navigate, NavLink, Route, Routes, useLocation } from 'react-router-dom';
+import { CityCanvas } from './city/City';
+import { LINKS } from './data';
+import Contact from './pages/Contact';
+import Effects from './pages/Effects';
+import Experience from './pages/Experience';
+import Film from './pages/Film';
+import Home from './pages/Home';
+import Lab from './pages/Lab';
+import Project from './pages/Project';
+import Research from './pages/Research';
+import Work from './pages/Work';
+import { CopyEmail, Go } from './ui';
 
-function App() {
+const NAV = [['/film', 'Film'], ['/work', 'Work'], ['/lab', 'Lab'], ['/research', 'Research'], ['/experience', 'Experience', 'Career'], ['/contact', 'Contact']];
+
+function Shell() {
+  const { pathname, hash } = useLocation();
+  const main = useRef<HTMLElement>(null);
+  const first = useRef(true);
+  useEffect(() => {
+    if (!hash) window.scrollTo(0, 0);
+    if (first.current) first.current = false;
+    else main.current?.focus({ preventScroll: true });
+  }, [pathname, hash]);
   return (
-    <div className="min-h-screen">
-      <Navigation />
-      <Hero />
-      <About />
-      <Skills />
-      <Education />
-      <Projects />
-      <Contact />
-    </div>
+    <>
+      <a className="skip" href="#main">Skip to content</a>
+      <CityCanvas />
+      <header className="top">
+        <Link className="brand" to="/" state="journey" onClick={() => window.scrollTo(0, 0)} aria-label="JK, Jasmeet Kaur: home, with the flight from India to Dubai">JK</Link>
+        <nav aria-label="Main">{NAV.map(([to, label, short]) => <NavLink key={to} to={to}>{short ? <><span className="long">{label}</span><span className="short">{short}</span></> : label}</NavLink>)}</nav>
+      </header>
+      <main id="main" ref={main} tabIndex={-1} key={pathname}>
+        <Routes>
+          <Route path="/" element={<Home />} />
+          <Route path="/film" element={<Film />} />
+          <Route path="/work" element={<Work />} />
+          <Route path="/work/:id" element={<Project />} />
+          <Route path="/lab" element={<Lab />} />
+          <Route path="/research" element={<Research />} />
+          <Route path="/experience" element={<Experience />} />
+          <Route path="/effects" element={<Effects />} />
+          <Route path="/contact" element={<Contact />} />
+          <Route path="*" element={<Navigate to="/" replace />} />
+        </Routes>
+      </main>
+      {!['/contact', '/film'].includes(pathname) && (
+        <footer><div className="wrap"><Link className="mail" to="/contact">Bring me the hard problem</Link><p className="links"><a href={`mailto:${LINKS.email}`}>Email</a><CopyEmail /><a href={LINKS.resume} download>Resume (PDF)</a><Go label="LinkedIn" href={LINKS.linkedin} /><Go label="GitHub" href={LINKS.github} /><Link to="/effects">11 effects</Link></p></div></footer>
+      )}
+    </>
   );
 }
-
-export default App;
+export default function App() {
+  return <BrowserRouter><Shell /></BrowserRouter>;
+}

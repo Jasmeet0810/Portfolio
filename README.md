@@ -1,24 +1,14 @@
-# Portfolio Website – 👋Jasmeet Kaur Virdi
+# Jasmeet Kaur: portfolio
 
-Welcome to my personal portfolio website! I'm Jasmeet Kaur Virdi, and this site is a reflection of my journey, skills, and passions as a developer and creative professional. It showcases my work, achievements, and the things that inspire me.
+React, Vite, TypeScript and three.js. Live at https://jasmeet08.vercel.app
 
-## ✨ About This Project
+- `src/data.ts`: projects, jobs and links. `src/corpus.ts`: the facts the home page searches. Edit text there.
+- `src/embed.ts`: semantic search in the browser. Vectors in `public/embed.bin` and `public/vocab.txt` come from [potion-base-2M](https://huggingface.co/minishlab/potion-base-2M) (MIT), reduced to int8.
+- `src/net.ts`, `public/digits.bin`: the digit network (784, 128, 64, 10).
+- `src/city/`: one WebGL city shared by every page. `formations.ts` holds the layouts. `sky.ts` keeps Dubai time and sets the page colours for day, sunset, dusk and night.
+- `src/film.ts`: the film of my story: scenes, years, words and camera path.
+- `src/map.ts`, `public/map.json`, `public/dubai.json`: the maps. Countries are simplified from [Natural Earth](https://www.naturalearthdata.com) (public domain). Dubai's coast, roads and routes are from [OpenStreetMap](https://www.openstreetmap.org/copyright) (© OpenStreetMap contributors, ODbL). `src/Journey.tsx` plays a short version from the JK logo.
+- `src/city/places.ts`, `src/city/real.ts`, `public/place-*.json`: the real places in the film. Outlines and streets are from OpenStreetMap; The Exchange Tower, Bayswater, Makateb 4, Ansal Bhawan and the Amity blocks are modelled by hand in `real.ts`.
+- `public/Jasmeet_Kaur_Resume.pdf`: the resume visitors download. Keep the phone number out of this copy.
 
-This website was designed and developed as a personal space to:
-- Present my professional profile, projects, and contact details
-- Highlight the technologies and tools I enjoy working with
-- Share my story and aspirations in a more personal, visual way
-
-## 🌐 Tech Stack
-
-The site is built using:
-- Technology Used - node
-- language - ts/js
-- framework - react 
-- Responsive design for mobile and desktop
-
-## 🚀 Features
-
-- Interactive UI/UX
-- Project gallery with live links
-- Contact Me using Social Media
+`npm install`, then `npm run dev` or `npm run build`.
