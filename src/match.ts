@@ -36,7 +36,7 @@ const SKILLS: Skill[] = [
   s('Git', 'git|github|gitlab|version control', 'My public code is on GitHub.', '/work/tenancy', 'tenancy'),
   s('PyTorch and TensorFlow', 'pytorch|tensorflow|keras', 'Three models trained on brain signals for my paper.', '/work/eeg', 'eeg', 'digits'),
   s('Machine learning', 'machine learning|ml|scikit-?learn|sklearn|deep learning|neural networks?|transformers?|lstm|cnns?', 'A paper comparing LSTM, CNN-LSTM and Transformer models.', '/research', 'eeg', 'digits'),
-  s('Time series', 'time[- ]series|signal processing', 'EEG signals, tested clean and with noise.', '/research', 'eeg'),
+  s('Time series', 'time[- ]series|signal processing', 'EEG signals from two labs, tested on people the model never met.', '/research', 'eeg'),
   s('NLP', 'nlp|natural language(?: processing| understanding)?|text (?:classification|mining)|summari[sz]ation', 'Contracts summarised, searched and questioned in plain English.', '/work/property', 'property', 'tenancy'),
   s('Image models', 'computer vision|image (?:recognition|classification)', 'A network that reads handwriting in your browser.', '/work/digits', 'digits'),
   s('Pandas', 'pandas|numpy', 'Ad campaign numbers worked out with Pandas.', '/work/campaign', 'campaign'),

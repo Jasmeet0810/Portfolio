@@ -6,9 +6,9 @@ import { useStage } from './useStage';
 type Car = { name: string; how: string };
 type Heat = { name: string; about: string; cars: Car[]; runs: number[][]; ends: number[]; before?: number[]; after?: number[] };
 const PAPER: Heat = {
-  name: 'The real test', about: 'The models from my paper, with noise added to real brain recordings. Who comes out on top?',
+  name: 'The real test', about: 'The three designs from my paper, on people they have never met. Who copes best?',
   cars: [{ name: 'LSTM', how: 'Reads step by step and remembers' }, { name: 'Transformer', how: 'Looks at every moment at once' }, { name: 'CNN-LSTM', how: 'Finds small patterns first' }],
-  runs: [[0, 98.6], [0, 96.2], [0, 85.3]], ends: [98.6, 96.2, 85.3],
+  runs: [[0, 43.4], [0, 45], [0, 55.4]], ends: [43.4, 45, 55.4],
 };
 const line = (v: number[], tall: number) => v.map((y, i) => `${i ? 'L' : 'M'}${((i / (v.length - 1)) * 600).toFixed(1)} ${(50 - (Math.max(-tall, Math.min(tall, y)) / tall) * 46).toFixed(1)}`).join('');
 function heat(kind: Trouble): Heat {
@@ -53,7 +53,7 @@ export function Race() {
         {done ? <button className="btn solid go" onClick={next}>{n === heats.length - 1 ? 'See my score' : 'Next race'}</button> : <button className="btn solid go" aria-disabled={pick === null || phase === 'race'} onClick={go}>{phase === 'race' ? 'Racing' : pick === null ? 'Pick a machine' : 'Start the race'}</button>}
         <p className="says" aria-live="polite">{done && !over ? <><b>{now.ends[pick!] === most ? 'Good bet.' : 'Not this time.'}</b> {won} came out on top with {most}%.</> : pick !== null && phase === 'pick' && !over ? <><b>{now.cars[pick].name}:</b> {now.cars[pick].how.toLowerCase()}.</> : ''}</p>
       </div>
-      <p className="fine">The first four races use the same small programs as the towers. The last one uses the results from my paper.</p>
+      <p className="fine">The first four races use the same small programs as the towers. The last one is a later test of the models from my paper. There, guessing gets about 50%.</p>
     </div></section>
   );
 }

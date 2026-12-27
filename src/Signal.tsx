@@ -61,7 +61,7 @@ export function Signal() {
           <div className="ending" role="status">
             <p className="versus"><span><b>{you}</b>You</span><span><b>{rival}</b>The machine</span></p>
             <p className="big-line">{you > rival ? 'You beat the machine. Take a bow.' : you === rival ? 'A draw. Your eyes are that good.' : 'The machine wins this one.'}</p>
-            <p>It has no eyes. It compares all 64 towers with the light at once, so noise fools it less. The LSTM in my paper held on too: 98.6% with noise added, while the CNN-LSTM dropped to 85.3%.</p>
+            <p>It has no eyes. It compares all 64 towers with the light at once, so noise fools it less.</p>
             <button className="btn solid" ref={(b) => b?.focus({ preventScroll: true })} onClick={replay}>Play again</button>
           </div>
         )}

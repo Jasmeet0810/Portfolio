@@ -10,7 +10,7 @@ export const EFFECTS: Entry[] = [
   { id: 'mirror', name: 'Planar reflection', at: 'Home', to: '/', does: 'The city is drawn a second time, upside down, in the water.' },
   { id: 'caustics', name: 'Water caustics', at: 'Banbasa', to: '/film?at=5.8', does: 'Ripples focus the sun into moving lines of light over the stones.' },
   { id: 'rim', name: 'Fresnel rim light', at: 'a project', to: '/work/property', does: 'Surfaces that turn away from you catch a warm edge of light.' },
-  { id: 'fog', name: 'Volumetric fog', at: 'Research, with noise added', to: '/research', does: 'Each line of sight is stepped through drifting fog. It appears only twice: the morning in Banbasa, and the noisy signal in Research.' },
+  { id: 'fog', name: 'Volumetric fog', at: 'Research, with new people', to: '/research', does: 'Each line of sight is stepped through drifting fog. It appears only twice: the morning in Banbasa, and the test on new people in Research.' },
   { id: 'bloom', name: 'Emissive bloom', at: 'Dubai at night', to: '/film?at=74', does: 'After dark, lit windows spill their glow into the air.' },
   { id: 'tone', name: 'ACES tone mapping', at: 'Future Legacy', to: '/film?at=62.5', does: 'A film curve keeps detail in the brightest and darkest parts of every frame.' },
 ];
